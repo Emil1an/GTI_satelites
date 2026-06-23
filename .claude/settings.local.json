@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(node -e \"const p=require\\('react-map-gl/package.json'\\); console.log\\('react-map-gl', p.version\\); console.log\\('exports keys:', Object.keys\\(p.exports||{}\\).join\\(', '\\)\\); const m=require\\('mapbox-gl/package.json'\\); console.log\\('mapbox-gl', m.version\\);\")",
+      "Bash(rm -f components/devices/PlanSwitcher.tsx components/map/MapLockedPlaceholder.tsx components/devices/LockedOverlay.tsx components/auth/ProtectedContent.tsx app/support_us/page.tsx)",
+      "Bash(rmdir app/support_us)"
+    ]
+  }
+}

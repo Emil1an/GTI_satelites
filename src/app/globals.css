@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+/* Skeleton shimmer para estados de carga (claro / oscuro) */
+@keyframes gti-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.gti-skeleton {
+  animation: gti-pulse 1.5s ease-in-out infinite;
+  background-color: #e4e4e7; /* zinc-200 (modo claro) */
+  border-radius: 0.5rem;
+}
+
+.dark .gti-skeleton {
+  background-color: #27272a; /* zinc-800 (modo oscuro) */
+}
